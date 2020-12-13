@@ -38,15 +38,15 @@ https://jiosaavn-api.vercel.app/album?id=21318145
       "media_url": "https://aac.saavncdn.com/870/57f9901b8cc521205e1fa043a29104ff_160.mp4",
       "other_qualities": [
         {
-          "quality": "96_P",
+          "quality": "96_KBPS",
           "url": "https://aac.saavncdn.com/870/57f9901b8cc521205e1fa043a29104ff_96_p.mp4"
         },
         {
-          "quality": "160_P",
+          "quality": "160_KBPS",
           "url": "https://aac.saavncdn.com/870/57f9901b8cc521205e1fa043a29104ff_160.mp4"
         },
         {
-          "quality": "96_P",
+          "quality": "320_KBPS",
           "url": "https://aac.saavncdn.com/870/57f9901b8cc521205e1fa043a29104ff_320.mp4"
         }
       ],
@@ -70,15 +70,15 @@ https://jiosaavn-api.vercel.app/album?id=21318145
       "media_url": "https://aac.saavncdn.com/870/ec5183010778d5db1164eabc32d9f0ed_160.mp4",
       "other_qualities": [
         {
-          "quality": "96_P",
+          "quality": "96_KBPS",
           "url": "https://aac.saavncdn.com/870/ec5183010778d5db1164eabc32d9f0ed_96_p.mp4"
         },
         {
-          "quality": "160_P",
+          "quality": "160_KBPS",
           "url": "https://aac.saavncdn.com/870/ec5183010778d5db1164eabc32d9f0ed_160.mp4"
         },
         {
-          "quality": "96_P",
+          "quality": "320_KBPS",
           "url": "https://aac.saavncdn.com/870/ec5183010778d5db1164eabc32d9f0ed_320.mp4"
         }
       ],
@@ -102,15 +102,15 @@ https://jiosaavn-api.vercel.app/album?id=21318145
       "media_url": "https://aac.saavncdn.com/870/fb54067c62d43a48ba62e1a6d3f543bd_160.mp4",
       "other_qualities": [
         {
-          "quality": "96_P",
+          "quality": "96_KBPS",
           "url": "https://aac.saavncdn.com/870/fb54067c62d43a48ba62e1a6d3f543bd_96_p.mp4"
         },
         {
-          "quality": "160_P",
+          "quality": "160_KBPS",
           "url": "https://aac.saavncdn.com/870/fb54067c62d43a48ba62e1a6d3f543bd_160.mp4"
         },
         {
-          "quality": "96_P",
+          "quality": "320_KBPS",
           "url": "https://aac.saavncdn.com/870/fb54067c62d43a48ba62e1a6d3f543bd_320.mp4"
         }
       ],
@@ -134,15 +134,15 @@ https://jiosaavn-api.vercel.app/album?id=21318145
       "media_url": "https://aac.saavncdn.com/870/801752bbd0e6602847d9f255638334c2_160.mp4",
       "other_qualities": [
         {
-          "quality": "96_P",
+          "quality": "96_KBPS",
           "url": "https://aac.saavncdn.com/870/801752bbd0e6602847d9f255638334c2_96_p.mp4"
         },
         {
-          "quality": "160_P",
+          "quality": "160_KBPS",
           "url": "https://aac.saavncdn.com/870/801752bbd0e6602847d9f255638334c2_160.mp4"
         },
         {
-          "quality": "96_P",
+          "quality": "320_KBPS",
           "url": "https://aac.saavncdn.com/870/801752bbd0e6602847d9f255638334c2_320.mp4"
         }
       ],
@@ -166,15 +166,15 @@ https://jiosaavn-api.vercel.app/album?id=21318145
       "media_url": "https://aac.saavncdn.com/870/674bfa34da8a92c938ca12976d19ba16_160.mp4",
       "other_qualities": [
         {
-          "quality": "96_P",
+          "quality": "96_KBPS",
           "url": "https://aac.saavncdn.com/870/674bfa34da8a92c938ca12976d19ba16_96_p.mp4"
         },
         {
-          "quality": "160_P",
+          "quality": "160_KBPS",
           "url": "https://aac.saavncdn.com/870/674bfa34da8a92c938ca12976d19ba16_160.mp4"
         },
         {
-          "quality": "96_P",
+          "quality": "320_KBPS",
           "url": "https://aac.saavncdn.com/870/674bfa34da8a92c938ca12976d19ba16_320.mp4"
         }
       ],
@@ -198,15 +198,15 @@ https://jiosaavn-api.vercel.app/album?id=21318145
       "media_url": "https://aac.saavncdn.com/870/8a062763356d3fac25cbf1a59185c096_160.mp4",
       "other_qualities": [
         {
-          "quality": "96_P",
+          "quality": "96_KBPS",
           "url": "https://aac.saavncdn.com/870/8a062763356d3fac25cbf1a59185c096_96_p.mp4"
         },
         {
-          "quality": "160_P",
+          "quality": "160_KBPS",
           "url": "https://aac.saavncdn.com/870/8a062763356d3fac25cbf1a59185c096_160.mp4"
         },
         {
-          "quality": "96_P",
+          "quality": "320_KBPS",
           "url": "https://aac.saavncdn.com/870/8a062763356d3fac25cbf1a59185c096_320.mp4"
         }
       ],
@@ -230,15 +230,15 @@ https://jiosaavn-api.vercel.app/album?id=21318145
       "media_url": "https://aac.saavncdn.com/870/883599aff86a962f350daf881fa2417d_160.mp4",
       "other_qualities": [
         {
-          "quality": "96_P",
+          "quality": "96_KBPS",
           "url": "https://aac.saavncdn.com/870/883599aff86a962f350daf881fa2417d_96_p.mp4"
         },
         {
-          "quality": "160_P",
+          "quality": "160_KBPS",
           "url": "https://aac.saavncdn.com/870/883599aff86a962f350daf881fa2417d_160.mp4"
         },
         {
-          "quality": "96_P",
+          "quality": "320_KBPS",
           "url": "https://aac.saavncdn.com/870/883599aff86a962f350daf881fa2417d_320.mp4"
         }
       ],
@@ -262,15 +262,15 @@ https://jiosaavn-api.vercel.app/album?id=21318145
       "media_url": "https://aac.saavncdn.com/870/8141712c9c899eebb279481168f5d4d9_160.mp4",
       "other_qualities": [
         {
-          "quality": "96_P",
+          "quality": "96_KBPS",
           "url": "https://aac.saavncdn.com/870/8141712c9c899eebb279481168f5d4d9_96_p.mp4"
         },
         {
-          "quality": "160_P",
+          "quality": "160_KBPS",
           "url": "https://aac.saavncdn.com/870/8141712c9c899eebb279481168f5d4d9_160.mp4"
         },
         {
-          "quality": "96_P",
+          "quality": "320_KBPS",
           "url": "https://aac.saavncdn.com/870/8141712c9c899eebb279481168f5d4d9_320.mp4"
         }
       ],
@@ -294,15 +294,15 @@ https://jiosaavn-api.vercel.app/album?id=21318145
       "media_url": "https://aac.saavncdn.com/870/518ecddfcd7fb33c2e8c88dcd9a8b98e_160.mp4",
       "other_qualities": [
         {
-          "quality": "96_P",
+          "quality": "96_KBPS",
           "url": "https://aac.saavncdn.com/870/518ecddfcd7fb33c2e8c88dcd9a8b98e_96_p.mp4"
         },
         {
-          "quality": "160_P",
+          "quality": "160_KBPS",
           "url": "https://aac.saavncdn.com/870/518ecddfcd7fb33c2e8c88dcd9a8b98e_160.mp4"
         },
         {
-          "quality": "96_P",
+          "quality": "320_KBPS",
           "url": "https://aac.saavncdn.com/870/518ecddfcd7fb33c2e8c88dcd9a8b98e_320.mp4"
         }
       ],
