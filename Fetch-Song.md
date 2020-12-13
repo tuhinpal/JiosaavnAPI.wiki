@@ -21,7 +21,7 @@ https://jiosaavn-api.vercel.app/song?id=iX_FM-ow
   "year": "2020",
   "primary_artists": "A.R. Rahman, Mohit Chauhan, Shreya Ghoshal",
   "singers": "A.R. Rahman, Mohit Chauhan, Shreya Ghoshal",
-  "image": "https://c.saavncdn.com/870/Dil-Bechara-Hindi-2020-20200709070438-150x150.jpg",
+  "image": "https://c.saavncdn.com/870/Dil-Bechara-Hindi-2020-20200709070438-500x500.jpg",
   "label": "Sony Music Entertainment India Pvt. Ltd.",
   "albumid": "21318145",
   "language": "hindi",
@@ -30,15 +30,15 @@ https://jiosaavn-api.vercel.app/song?id=iX_FM-ow
   "media_url": "https://aac.saavncdn.com/870/ec5183010778d5db1164eabc32d9f0ed_160.mp4",
   "other_qualities": [
     {
-      "quality": "96_P",
+      "quality": "96_KBPS",
       "url": "https://aac.saavncdn.com/870/ec5183010778d5db1164eabc32d9f0ed_96_p.mp4"
     },
     {
-      "quality": "160_P",
+      "quality": "160_KBPS",
       "url": "https://aac.saavncdn.com/870/ec5183010778d5db1164eabc32d9f0ed_160.mp4"
     },
     {
-      "quality": "96_P",
+      "quality": "320_KBPS",
       "url": "https://aac.saavncdn.com/870/ec5183010778d5db1164eabc32d9f0ed_320.mp4"
     }
   ],
