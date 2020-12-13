@@ -1,4 +1,3 @@
-## Song Search
 
 ### Method {GET}
 
