@@ -10,6 +10,10 @@ http://[Your-Url]/search?query={song-name}
 https://jiosaavn-api.vercel.app/search?query=taare+ginn
 ```
 
+#### ***Note:***
+- You need the <tt>id</tt> object to get the detail of the song.
+
+
 #### ***Result:***
 
 ```json
